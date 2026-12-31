@@ -1,7 +1,7 @@
 {
   "version": "0.1.0",
-  "generated_at": "2026-12-30T03:28:59+00:00",
-  "today": "2026-12-30",
+  "generated_at": "2026-12-31T03:39:47+00:00",
+  "today": "2026-12-31",
   "phase": {
     "phase": 4,
     "label": "④ 하강·침체",
@@ -18,13 +18,13 @@
         "key": "foreign_flow",
         "name": "외국인 순매수",
         "weight": 1.5,
-        "rationale": "삼성전자 20일 누적 순매도 지속 -21,947,934주 (-38,243억원) / SK하이닉스 20일 누적 순매도 지속 -3,846,981주 (-46,739억원)"
+        "rationale": "삼성전자 20일 누적 순매도 지속 -26,601,623주 (-47,019억원) / SK하이닉스 20일 누적 순매도 지속 -3,957,942주 (-48,173억원)"
       },
       {
         "key": "spot_price",
         "name": "현물가격 (spot)",
         "weight": 1.0,
-        "rationale": "현물가 1개월 -21.5% 하락 → 고정가 하락 선행"
+        "rationale": "현물가 1개월 -21.0% 하락 → 고정가 하락 선행"
       }
     ],
     "dissenters": [
@@ -58,7 +58,7 @@
         "phase": 3,
         "phase_label": "③ 고점·과열",
         "weight": 0.5,
-        "rationale": "삼성전자 P/B 1.89배 → 과거 범위 중간 / SK하이닉스 P/B 2.57배 → 과거 고점(2.0~2.5) 구간 / 2025~26년은 과거 범위를 크게 벗어나 참고치로만 사용"
+        "rationale": "삼성전자 P/B 1.90배 → 과거 범위 중간 / SK하이닉스 P/B 2.60배 → 과거 고점(2.0~2.5) 구간 / 2025~26년은 과거 범위를 크게 벗어나 참고치로만 사용"
       }
     ],
     "summary": "④ 하강·침체 가능성 42% (지표 7/10개 반영, 상승 성향 -0.36). 주된 근거: 외국인 순매수, 현물가격 (spot).",
@@ -87,10 +87,10 @@
       "key": "spot_price",
       "name": "현물가격 (spot)",
       "status": "bear",
-      "headline": "DDR4 8GB 현물 $4.13 · 1M -21.5%",
-      "rationale": "현물가 1개월 -21.5% 하락 → 고정가 하락 선행",
+      "headline": "DDR4 8GB 현물 $4.10 · 1M -21.0%",
+      "rationale": "현물가 1개월 -21.0% 하락 → 고정가 하락 선행",
       "lead_lag": "선행 1~3개월",
-      "as_of": "2026-12-30",
+      "as_of": "2026-12-31",
       "freshness": "fresh",
       "votes": {
         "4": 1.0,
@@ -98,14 +98,14 @@
       },
       "metrics": {
         "product": "dram_ddr4_8gb",
-        "spot": 4.13,
-        "chg_1m": -21.482889733840306,
-        "chg_1w": -3.7296037296037365,
+        "spot": 4.1,
+        "chg_1m": -21.001926782273618,
+        "chg_1w": -3.301886792452846,
         "contract": null,
         "premium_pct": null
       },
       "sources": [],
-      "next_release": "2026-12-31 · DRAMeXchange 현물가 (매 거래일)",
+      "next_release": "2027-01-01 · DRAMeXchange 현물가 (매 거래일)",
       "needs_manual": [],
       "status_label": "🔴 비우호"
     },
@@ -219,7 +219,7 @@
       "votes": {},
       "metrics": {},
       "sources": [],
-      "next_release": "2026-12-31 · DART 단일판매·공급계약 공시 (수시)",
+      "next_release": "2027-01-01 · DART 단일판매·공급계약 공시 (수시)",
       "needs_manual": [
         "DART_API_KEY 설정"
       ],
@@ -229,10 +229,10 @@
       "key": "foreign_flow",
       "name": "외국인 순매수",
       "status": "bear",
-      "headline": "삼성전자 20일 -21,947,934주 · SK하이닉스 20일 -3,846,981주",
-      "rationale": "삼성전자 20일 누적 순매도 지속 -21,947,934주 (-38,243억원) / SK하이닉스 20일 누적 순매도 지속 -3,846,981주 (-46,739억원)",
+      "headline": "삼성전자 20일 -26,601,623주 · SK하이닉스 20일 -3,957,942주",
+      "rationale": "삼성전자 20일 누적 순매도 지속 -26,601,623주 (-47,019억원) / SK하이닉스 20일 누적 순매도 지속 -3,957,942주 (-48,173억원)",
       "lead_lag": "동행",
-      "as_of": "2026-12-29",
+      "as_of": "2026-12-30",
       "freshness": "fresh",
       "votes": {
         "4": 1.5
@@ -240,23 +240,23 @@
       "metrics": {
         "005930": {
           "name": "삼성전자",
-          "cum20_shares": -21947934.0,
-          "prev20_shares": -10978056.0,
-          "cum20_value_krw_bn": -38243.29204,
+          "cum20_shares": -26601623.0,
+          "prev20_shares": -6956092.0,
+          "cum20_value_krw_bn": -47018.539764,
           "days": 20,
-          "as_of": "2026-12-29"
+          "as_of": "2026-12-30"
         },
         "000660": {
           "name": "SK하이닉스",
-          "cum20_shares": -3846981.0,
-          "prev20_shares": -4715129.0,
-          "cum20_value_krw_bn": -46738.72666000001,
+          "cum20_shares": -3957942.0,
+          "prev20_shares": -4144669.0,
+          "cum20_value_krw_bn": -48173.17873000001,
           "days": 20,
-          "as_of": "2026-12-29"
+          "as_of": "2026-12-30"
         }
       },
       "sources": [],
-      "next_release": "2026-12-31 · KRX 투자자별 매매 (매 거래일)",
+      "next_release": "2027-01-01 · KRX 투자자별 매매 (매 거래일)",
       "needs_manual": [],
       "status_label": "🔴 비우호"
     },
@@ -264,19 +264,19 @@
       "key": "usdkrw",
       "name": "원/달러 환율",
       "status": "neutral",
-      "headline": "USD/KRW 1,331.3 · 20일 +0.0%",
-      "rationale": "환율 20일 변동 +0.0% → 중립",
+      "headline": "USD/KRW 1,333.4 · 20일 +0.4%",
+      "rationale": "환율 20일 변동 +0.4% → 중립",
       "lead_lag": "동행",
-      "as_of": "2026-12-29",
+      "as_of": "2026-12-30",
       "freshness": "fresh",
       "votes": {},
       "metrics": {
-        "rate": 1331.27,
-        "chg_window_pct": 0.02855232213030412,
+        "rate": 1333.4,
+        "chg_window_pct": 0.4482278051904043,
         "foreign_status": "bear"
       },
       "sources": [],
-      "next_release": "2026-12-31 · 원/달러 환율 (매 거래일)",
+      "next_release": "2027-01-01 · 원/달러 환율 (매 거래일)",
       "needs_manual": [],
       "status_label": "⚪ 중립"
     },
@@ -284,20 +284,20 @@
       "key": "pbr",
       "name": "P/B (삼성전자·하이닉스)",
       "status": "caution",
-      "headline": "삼성전자 1.89배 · SK하이닉스 2.57배",
-      "rationale": "삼성전자 P/B 1.89배 → 과거 범위 중간 / SK하이닉스 P/B 2.57배 → 과거 고점(2.0~2.5) 구간 / 2025~26년은 과거 범위를 크게 벗어나 참고치로만 사용",
+      "headline": "삼성전자 1.90배 · SK하이닉스 2.60배",
+      "rationale": "삼성전자 P/B 1.90배 → 과거 범위 중간 / SK하이닉스 P/B 2.60배 → 과거 고점(2.0~2.5) 구간 / 2025~26년은 과거 범위를 크게 벗어나 참고치로만 사용",
       "lead_lag": "—",
-      "as_of": "2026-12-30",
+      "as_of": "2026-12-31",
       "freshness": "fresh",
       "votes": {
         "3": 0.5
       },
       "metrics": {
-        "삼성전자": 1.89,
-        "SK하이닉스": 2.57
+        "삼성전자": 1.9,
+        "SK하이닉스": 2.6
       },
       "sources": [],
-      "next_release": "2026-12-31 · P/B 갱신 (매 거래일)",
+      "next_release": "2027-01-01 · P/B 갱신 (매 거래일)",
       "needs_manual": [],
       "status_label": "🟡 경계"
     }
@@ -308,39 +308,39 @@
       "ok": true,
       "mode": "auto",
       "message": "9개 가격 (spot)",
-      "fetched_at": "2026-12-30T03:28:52+00:00",
+      "fetched_at": "2026-12-31T03:39:38+00:00",
       "count": 9
     },
     {
       "key": "trendforce_news",
       "ok": true,
       "mode": "auto",
-      "message": "헤드라인 7건",
-      "fetched_at": "2026-12-30T03:28:53+00:00",
-      "count": 7
+      "message": "헤드라인 8건",
+      "fetched_at": "2026-12-31T03:39:39+00:00",
+      "count": 8
     },
     {
       "key": "fx",
       "ok": true,
       "mode": "auto",
-      "message": "frankfurter 63일 (최근 1331.3)",
-      "fetched_at": "2026-12-30T03:28:53+00:00",
+      "message": "frankfurter 63일 (최근 1333.4)",
+      "fetched_at": "2026-12-31T03:39:40+00:00",
       "count": 63
     },
     {
       "key": "naver_005930",
       "ok": true,
       "mode": "auto",
-      "message": "순매매 60일, PBR 1.89",
-      "fetched_at": "2026-12-30T03:28:55+00:00",
+      "message": "순매매 60일, PBR 1.90",
+      "fetched_at": "2026-12-31T03:39:41+00:00",
       "count": 60
     },
     {
       "key": "naver_000660",
       "ok": true,
       "mode": "auto",
-      "message": "순매매 60일, PBR 2.57",
-      "fetched_at": "2026-12-30T03:28:55+00:00",
+      "message": "순매매 60일, PBR 2.60",
+      "fetched_at": "2026-12-31T03:39:42+00:00",
       "count": 60
     },
     {
@@ -348,7 +348,7 @@
       "ok": true,
       "mode": "auto",
       "message": "분기 70개 (최근 2026-12-03 매출 $63.61B)",
-      "fetched_at": "2026-12-30T03:28:57+00:00",
+      "fetched_at": "2026-12-31T03:39:44+00:00",
       "count": 70
     },
     {
@@ -356,7 +356,7 @@
       "ok": true,
       "mode": "auto",
       "message": "분기 75개 (최근 2026-10-25 $115.8B)",
-      "fetched_at": "2026-12-30T03:28:57+00:00",
+      "fetched_at": "2026-12-31T03:39:44+00:00",
       "count": 75
     },
     {
@@ -364,7 +364,7 @@
       "ok": true,
       "mode": "auto",
       "message": "2026-11 NT$561.9B (YoY 63.52851303685409%)",
-      "fetched_at": "2026-12-30T03:28:59+00:00",
+      "fetched_at": "2026-12-31T03:39:47+00:00",
       "count": 1
     },
     {
@@ -372,7 +372,7 @@
       "ok": false,
       "mode": "needs_key",
       "message": "DART_API_KEY 미설정 (무료 발급: opendart.fss.or.kr)",
-      "fetched_at": "2026-12-30T03:28:59+00:00",
+      "fetched_at": "2026-12-31T03:39:47+00:00",
       "count": 0
     },
     {
@@ -380,7 +380,7 @@
       "ok": false,
       "mode": "needs_key",
       "message": "DART_API_KEY 미설정 (무료 발급: opendart.fss.or.kr)",
-      "fetched_at": "2026-12-30T03:28:59+00:00",
+      "fetched_at": "2026-12-31T03:39:47+00:00",
       "count": 0
     }
   ],
@@ -390,40 +390,40 @@
       "label": "TrendForce 월말 고정거래가격 발표",
       "date": "2026-12-31",
       "est": true,
-      "days": 1
+      "days": 0
     },
     {
       "key": "equipment_orders",
       "label": "DART 단일판매·공급계약 공시 (수시)",
-      "date": "2026-12-31",
+      "date": "2027-01-01",
       "est": false,
       "days": 1
     },
     {
       "key": "foreign_flow",
       "label": "KRX 투자자별 매매 (매 거래일)",
-      "date": "2026-12-31",
+      "date": "2027-01-01",
       "est": false,
       "days": 1
     },
     {
       "key": "pbr",
       "label": "P/B 갱신 (매 거래일)",
-      "date": "2026-12-31",
+      "date": "2027-01-01",
       "est": false,
       "days": 1
     },
     {
       "key": "spot_price",
       "label": "DRAMeXchange 현물가 (매 거래일)",
-      "date": "2026-12-31",
+      "date": "2027-01-01",
       "est": false,
       "days": 1
     },
     {
       "key": "usdkrw",
       "label": "원/달러 환율 (매 거래일)",
-      "date": "2026-12-31",
+      "date": "2027-01-01",
       "est": false,
       "days": 1
     },
@@ -432,79 +432,84 @@
       "label": "삼성전자 잠정실적 (7일경)",
       "date": "2027-01-07",
       "est": true,
-      "days": 8
+      "days": 7
     },
     {
       "key": "nvidia_tsmc",
       "label": "TSMC 월매출 공시 (10일경)",
       "date": "2027-01-10",
       "est": true,
-      "days": 11
+      "days": 10
     },
     {
       "key": "capex",
       "label": "SK하이닉스 실적·CAPEX 코멘트 (하순, 예상)",
       "date": "2027-01-24",
       "est": true,
-      "days": 25
+      "days": 24
     },
     {
       "key": "inventory_weeks",
       "label": "삼성전자 확정실적·컨콜 (재고 코멘트, 하순)",
       "date": "2027-01-28",
       "est": true,
-      "days": 29
+      "days": 28
     },
     {
       "key": "nvidia_tsmc",
       "label": "엔비디아 분기 실적 (하순, 예상)",
       "date": "2027-02-25",
       "est": true,
-      "days": 57
+      "days": 56
     },
     {
       "key": "micron",
       "label": "마이크론 분기 실적 (하순, 예상)",
       "date": "2027-03-25",
       "est": true,
-      "days": 85
+      "days": 84
     }
   ],
   "news": [
     {
       "title": "Wafer Fabrication / Foundry",
       "url": "https://www.trendforce.com/research/wafer-fabrication-foundry",
-      "seen": "2026-12-30"
+      "seen": "2026-12-31"
     },
     {
       "title": "Mobile DRAM Contract Price",
       "url": "https://www.trendforce.com/price/dram/mobileDram_contract",
-      "seen": "2026-12-30"
+      "seen": "2026-12-31"
     },
     {
       "title": "NAND Flash Contract Price",
       "url": "https://www.trendforce.com/price/flash/flash_contract",
-      "seen": "2026-12-30"
+      "seen": "2026-12-31"
     },
     {
       "title": "PC-Client OEM SSD Contract Price",
       "url": "https://www.trendforce.com/price/flash/pcc_oem_ssd_contract",
-      "seen": "2026-12-30"
+      "seen": "2026-12-31"
     },
     {
       "title": "NAND Flash Wafer Contract Price",
       "url": "https://www.trendforce.com/price/flash/wafer_contract",
-      "seen": "2026-12-30"
+      "seen": "2026-12-31"
+    },
+    {
+      "title": "MLCC Contract Pricing Diverges in 1Q27 as Falling Consumer-Grade Spot Prices Signal Downside Risks, Says TrendForce",
+      "url": "https://www.trendforce.com/presscenter/news/20261230-13378.html",
+      "seen": "2026-12-31"
     },
     {
       "title": "DRAM Contract Price Increases to Moderate in 1Q27; NAND Flash Prices Turn Downward Amid Tighter U.S. Export Controls and Weak Consumer Demand, Says TrendForce",
       "url": "https://www.trendforce.com/presscenter/news/20261229-13376.html",
-      "seen": "2026-12-30"
+      "seen": "2026-12-31"
     },
     {
       "title": "Samsung Poised to Reclaim HBM Revenue Leadership in 2027 as Suppliers Expand Capacity and Accelerate Product Transitions, Says TrendForce",
       "url": "https://www.trendforce.com/presscenter/news/20261224-13372.html",
-      "seen": "2026-12-30"
+      "seen": "2026-12-31"
     }
   ],
   "changes": []
